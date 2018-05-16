@@ -1,7 +1,7 @@
 
 # APACHE SSL - creazioni certificati per connessioni cifrate
 
-###Creazione certificati 
+### Creazione certificati 
 Normalmente le connessioni http avvengono in chiaro. Per poter cifrare una connessionie http è neccessario che il server utilizzi il modullo apache/http ssl/tls per crifrare le connessioni con il client che di default (con i moderno browser supporterà tale connessione).
 
 Solitamente un server esposto su internet offrirà un certificato digitale per garantire che è effettivamente il server "che dice di essere". Tale certificato digitale è composto da questi elementi:
@@ -45,7 +45,7 @@ Per poter leggere testualmente un certificato possiamo usare il seguente comando
 	openssl x509 -in my-CA.crt -text -noout
 
 
-###Creiamo un certificato per il server
+### Creiamo un certificato per il server
 
 
 Creazione chiave privata per il server:
@@ -76,7 +76,7 @@ Passiamo a generare la richiesta di certificato my-server.csr. Per comodità ven
 	-rw-r--r-- 1 root root 733 Jan 15 12:06 my-server.csr
 	-rw-r--r-- 1 root root 963 Jan 15 12:00 my-server.key
 
-**il Common Name fornito deve corrispondere all’indirizzo usato per la connessione SSL. In caso contrario i browser rileveranno un’incongruenza tra dati del certificato e sito web che fornisce tale certificato.**
+** il Common Name fornito deve corrispondere all’indirizzo usato per la connessione SSL. In caso contrario i browser rileveranno un’incongruenza tra dati del certificato e sito web che fornisce tale certificato. **
 
 Come ultimo passo torniamo a travestirci da CA e dalla richiesta di certificato appena creata, generiamo il certificato in formato X.509, firmato con la chiave privata della CA:
 
