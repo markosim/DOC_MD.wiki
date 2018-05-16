@@ -76,7 +76,7 @@ Passiamo a generare la richiesta di certificato my-server.csr. Per comodità ven
 	-rw-r--r-- 1 root root 733 Jan 15 12:06 my-server.csr
 	-rw-r--r-- 1 root root 963 Jan 15 12:00 my-server.key
 
-** il Common Name fornito deve corrispondere all’indirizzo usato per la connessione SSL. In caso contrario i browser rileveranno un’incongruenza tra dati del certificato e sito web che fornisce tale certificato. **
+**il Common Name fornito deve corrispondere all’indirizzo usato per la connessione SSL. In caso contrario i browser rileveranno un’incongruenza tra dati del certificato e sito web che fornisce tale certificato.**
 
 Come ultimo passo torniamo a travestirci da CA e dalla richiesta di certificato appena creata, generiamo il certificato in formato X.509, firmato con la chiave privata della CA:
 
