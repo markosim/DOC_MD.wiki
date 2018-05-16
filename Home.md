@@ -1,5 +1,5 @@
 
-#APACHE SSL - creazioni certificati per connessioni cifrate
+# APACHE SSL - creazioni certificati per connessioni cifrate
 
 ###Creazione certificati 
 Normalmente le connessioni http avvengono in chiaro. Per poter cifrare una connessionie http è neccessario che il server utilizzi il modullo apache/http ssl/tls per crifrare le connessioni con il client che di default (con i moderno browser supporterà tale connessione).
