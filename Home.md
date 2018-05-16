@@ -99,7 +99,7 @@ Come ultimo passo torniamo a travestirci da CA e dalla richiesta di certificato 
 
 Consiglio di proteggerli adeguatamente sia a livello di permessi (chmod 400) che predisponendone una copia di sicurezza. Risulta evidente il danno provocato da un’appropriazione indebita o da una loro perdita per un guasto hardware. A questo punto non ci resta che configurare Apache perché, utilizzando alcuni dei file generati, sia in grado di instaurare una connessione SSL
 
-###Configurazione APACHE HTTPD:
+### Configurazione APACHE HTTPD:
 
 Siamo quindi in possesso di: 
 
@@ -162,7 +162,7 @@ A meno che non si proceda come segue per registrare la pass phrase:
 
 
 
-##Virtual hosts
+## Virtual hosts
 Possiamo creare all' interno della dir /etc/httpd/conf.d/ il file vhost1.conf così composto:
 
 
@@ -182,7 +182,7 @@ Possiamo fare un check della configurazione dei Virtual host dando il comando :
 
 
 
-###CGI
+### CGI
 Possiamo fare eseguire comandi shell (per pagine dinamiche) mettendo degli script sotto /var/www/cgi-bin/ 
 
 	# vi /var/www/cgi-bin/systime.sh 
